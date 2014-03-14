@@ -1,1 +1,1 @@
-The BIMvie.ws release is a JAR file. This way you can easily add it as a BIMserver plugin. You can however also install this on any webserver such as Apache or NGinx or perhaps something like IIS too. Just unzip the JAR file.
+The BIMvie.ws release is a JAR file. This way you can easily add it as a BIMserver plugin (just put it in the 'plugins' directory of your BIMserver; you might want to restart). You can however also install this on any webserver such as Apache or NGinx or perhaps something like IIS too. Just unzip the JAR file.
