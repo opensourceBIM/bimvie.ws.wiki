@@ -19,7 +19,7 @@ Safari on windows is not supported (by Apple anymore). Safari on OSX requires yo
 Please let us know if you have a os/browser/version combination that is not in the list
 
 | Date | OS | Browser | Version | Basic Functionality | 3D | Extra |
-| ------------- |------------| -----|-----|-----|-----|
+| ------------- |------------| -----|-----|-----|-----|-----|
 | 24-06-2014 | Windows 7 - 64 | Google Chrome | 1.3.2 | Yes | Yes | |
 | 24-06-2014 | Windows 7 - 64 | Opera | 1.3.2 | Yes | Yes | |
 | 24-06-2014 | Windows 7 - 64 | Safari 5 | 1.3.2 | No | No | WebSocket implementation is faulty in this version of Safari, no possibility to show a useful error message |
