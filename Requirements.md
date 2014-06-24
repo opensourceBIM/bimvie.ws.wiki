@@ -19,6 +19,7 @@ Safari on windows is not supported (by Apple anymore). Safari on OSX requires yo
 Please let us know if you have a os/browser/version combination that is not in the list
 
 | Date | OS | Browser | Basic Functionality | 3D |
+| ------------- |------------| -----|-----|-----|
 | 24-06-2014 | Windows 7 - 64 | Google Chrome | Yes | Yes |
 | 24-06-2014 | Windows 7 - 64 | Opera | Yes | Yes |
 | 24-06-2014 | Windows 7 - 64 | Safari 5 | No | No |
