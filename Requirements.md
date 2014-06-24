@@ -10,4 +10,6 @@ For viewing in 3D you need:
 - A videocard + drivers supporting OpenGL
 - A browser with WebGL support that is also enabled (a recent version of Google Chrome, Firefox, Opera or Safari)
 
+Internet Explorer might work, but we do not support it, and we never will.
+
 Safari on windows is not supported (by Apple anymore). Safari on OSX requires you to explicitly enable WebGL http://onvert.com/guides/enable-webgl-safari/.
