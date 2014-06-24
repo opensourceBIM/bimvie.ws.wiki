@@ -23,3 +23,4 @@ Please let us know if you have a os/browser/version combination that is not in t
 | 24-06-2014 | Windows 7 - 64 | Google Chrome | 1.3.2 | Yes | Yes |
 | 24-06-2014 | Windows 7 - 64 | Opera | 1.3.2 | Yes | Yes |
 | 24-06-2014 | Windows 7 - 64 | Safari 5 | 1.3.2 | No | No |
+| 24-06-2014 | OSX 10.9.3 - 64 | Safari 7 | 1.3.2. | Yes | Yes |
